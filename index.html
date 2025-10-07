@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust Adventures | Discover Your Next Journey</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-globe-americas"></i>
+                    Wanderlust
+                </a>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#destinations" class="nav-link">Destinations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#tours" class="nav-link">Tours</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#testimonials" class="nav-link">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#booking" class="nav-link">Book Now</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Discover Your Next Adventure</h1>
+            <p class="hero-subtitle">Explore the world with our expertly crafted travel experiences and create memories that last a lifetime</p>
+            <div class="hero-buttons">
+                <a href="#destinations" class="btn">Explore Destinations</a>
+                <a href="#booking" class="btn btn-secondary">Book Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="container">
+        <div class="search-section">
+            <form class="search-form">
+                <div class="form-group">
+                    <label for="destination" class="form-label">Destination</label>
+                    <input type="text" class="form-control" id="destination" placeholder="Where do you want to go?">
+                </div>
+                <div class="form-group">
+                    <label for="travel-date" class="form-label">Travel Date</label>
+                    <input type="date" class="form-control" id="travel-date">
+                </div>
+                <div class="form-group">
+                    <label for="travelers" class="form-label">Travelers</label>
+                    <select class="form-control" id="travelers">
+                        <option value="1">1 Traveler</option>
+                        <option value="2">2 Travelers</option>
+                        <option value="3">3 Travelers</option>
+                        <option value="4">4 Travelers</option>
+                        <option value="5">5+ Travelers</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="budget" class="form-label">Budget</label>
+                    <select class="form-control" id="budget">
+                        <option value="economy">Economy</option>
+                        <option value="standard">Standard</option>
+                        <option value="luxury">Luxury</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <button type="submit" class="btn" style="width: 100%; margin-top: 28px;">Search</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">15K+</div>
+                    <div class="stat-label">Happy Travelers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">120+</div>
+                    <div class="stat-label">Destinations</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">8</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Satisfaction Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="section destinations" id="destinations">
+        <div class="container">
+            <h2 class="section-title">Popular Destinations</h2>
+            <div class="destination-grid">
+                <!-- Destination 1 -->
+                <div class="destination-card fade-in">
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1539667547527-36bfc1f96b14?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Bali">
+                        <div class="destination-price">$1,299</div>
+                    </div>
+                    <div class="destination-content">
+                        <h3 class="destination-title">Bali, Indonesia</h3>
+                        <div class="destination-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Indonesia
+                        </div>
+                        <p>Experience the perfect blend of stunning beaches, vibrant culture, and lush landscapes in this tropical paradise.</p>
+                        <div class="destination-features">
+                            <div class="feature">
+                                <i class="fas fa-clock"></i>
+                                <span>7 Days</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-user-friends"></i>
+                                <span>Group Tour</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                            </div>
+                        </div>
+                        <a href="#booking" class="btn" style="width: 100%;">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- Destination 2 -->
+                <div class="destination-card fade-in">
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Santorini">
+                        <div class="destination-price">$1,899</div>
+                    </div>
+                    <div class="destination-content">
+                        <h3 class="destination-title">Santorini, Greece</h3>
+                        <div class="destination-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Greece
+                        </div>
+                        <p>Discover breathtaking sunsets, white-washed buildings, and crystal-clear waters in this iconic Greek island.</p>
+                        <div class="destination-features">
+                            <div class="feature">
+                                <i class="fas fa-clock"></i>
+                                <span>5 Days</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-user-friends"></i>
+                                <span>Private Tour</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                            </div>
+                        </div>
+                        <a href="#booking" class="btn" style="width: 100%;">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- Destination 3 -->
+                <div class="destination-card fade-in">
+                    <div class="destination-img">
+                        <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Kyoto">
+                        <div class="destination-price">$2,199</div>
+                    </div>
+                    <div class="destination-content">
+                        <h3 class="destination-title">Kyoto, Japan</h3>
+                        <div class="destination-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Japan
+                        </div>
+                        <p>Immerse yourself in ancient traditions, stunning temples, and beautiful gardens in Japan's cultural heart.</p>
+                        <div class="destination-features">
+                            <div class="feature">
+                                <i class="fas fa-clock"></i>
+                                <span>10 Days</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-user-friends"></i>
+                                <span>Group Tour</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-star"></i>
+                                <span>4.7</span>
+                            </div>
+                        </div>
+                        <a href="#booking" class="btn" style="width: 100%;">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Tours Section -->
+<section class="section tours" id="tours">
+    <div class="container">
+        <h2 class="section-title">Featured Tour Packages</h2>
+        <p class="section-subtitle">Carefully curated experiences for every type of traveler</p>
+        
+        <div class="tour-cards">
+            <!-- Tour Card 1 -->
+            <div class="tour-card featured">
+                <div class="tour-card-header">
+                    <img src="https://images.unsplash.com/photo-1502602898536-47ad22581b52?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="European Explorer" class="tour-card-image">
+                    <div class="tour-card-badge">
+                        <span class="tour-badge popular">Most Popular</span>
+                        <span class="tour-badge duration">14 Days</span>
+                    </div>
+                    <div class="tour-card-price">$3,499</div>
+                </div>
+                <div class="tour-card-body">
+                    <h3 class="tour-card-title">European Explorer</h3>
+                    <div class="tour-card-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        France, Italy, Spain
+                    </div>
+                    <p class="tour-card-description">
+                        14-day tour through the heart of Europe visiting Paris, Rome, and Barcelona. 
+                        Includes guided tours, accommodation, and select meals.
+                    </p>
+                    
+                    <div class="tour-card-features">
+                        <div class="tour-feature">
+                            <i class="fas fa-users"></i>
+                            Max 20 People
+                        </div>
+                        <div class="tour-feature">
+                            <i class="fas fa-bed"></i>
+                            4-Star Hotels
+                        </div>
+                        <div class="tour-feature">
+                            <i class="fas fa-utensils"></i>
+                            Breakfast & Dinners
+                        </div>
+                        <div class="tour-feature">
+                            <i class="fas fa-train"></i>
+                            High-Speed Train
+                        </div>
+                    </div>
+                    
+                    <div class="tour-card-highlights">
+                        <h4><i class="fas fa-star"></i> Tour Highlights</h4>
+                        <div class="tour-highlights-list">
+                            <div class="tour-highlight">Eiffel Tower & Louvre Museum</div>
+                            <div class="tour-highlight">Colosseum & Vatican City</div>
+                            <div class="tour-highlight">Sagrada Familia & Park Güell</div>
+                        </div>
+                    </div>
+                    
+                    <div class="tour-card-footer">
+                        <div class="tour-card-rating">
+                            <div class="tour-rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="tour-rating-text">4.9 (128 reviews)</span>
+                        </div>
+                        <div class="tour-card-actions">
+                            <a href="#booking" class="btn btn-accent btn-sm">
+                                <i class="fas fa-ticket-alt"></i>
+                                Book Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tour Card 2 -->
+            <div class="tour-card">
+                <div class="tour-card-header">
+                    <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Asian Adventure" class="tour-card-image">
+                    <div class="tour-card-badge">
+                        <span class="tour-badge cultural">Cultural</span>
+                        <span class="tour-badge duration">21 Days</span>
+                    </div>
+                    <div class="tour-card-price">$2,899</div>
+                </div>
+                <div class="tour-card-body">
+                    <h3 class="tour-card-title">Asian Adventure</h3>
+                    <div class="tour-card-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Thailand, Vietnam, Cambodia
+                    </div>
+                    <p class="tour-card-description">
+                        21-day journey through Southeast Asia. Experience ancient temples, 
+                        bustling markets, and pristine beaches.
+                    </p>
+                    
+                    <div class="tour-card-features">
+                        <div class="tour-feature">
+                            <i class="fas fa-users"></i>
+                            Max 15 People
+                        </div>
+                        <div class="tour-feature">
+                            <i class="fas fa-bed"></i>
+                            3-4 Star Hotels
+                        </div>
+                        <div class="tour-feature">
+                            <i class="fas fa-utensils"></i>
+                            Most Meals Included
+                        </div>
+                        <div class="tour-feature">
+                            <i class="fas fa-plane"></i>
+                            Domestic Flights
+                        </div>
+                    </div>
+                    
+                    <div class="tour-card-highlights">
+                        <h4><i class="fas fa-star"></i> Tour Highlights</h4>
+                        <div class="tour-highlights-list">
+                            <div class="tour-highlight">Angkor Wat Temples</div>
+                            <div class="tour-highlight">Halong Bay Cruise</div>
+                            <div class="tour-highlight">Thai Cooking Class</div>
+                        </div>
+                    </div>
+                    
+                    <div class="tour-card-footer">
+                        <div class="tour-card-rating">
+                            <div class="tour-rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="tour-rating-text">4.7 (94 reviews)</span>
+                        </div>
+                        <div class="tour-card-actions">
+                            <a href="#booking" class="btn btn-accent btn-sm">
+                                <i class="fas fa-ticket-alt"></i>
+                                Book Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tour Card 3 -->
+            <div class="tour-card popular">
+                <div class="tour-card-header">
+                    <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="African Safari" class="tour-card-image">
+                    <div class="tour-card-badge">
+                        <span class="tour-badge adventure">Adventure</span>
+                        <span class="tour-badge luxury">Luxury</span>
+                        <span class="tour-badge duration">10 Days</span>
+                    </div>
+                    <div class="tour-card-price">$4,199</div>
+                </div>
+                <div class="tour-card-body">
+                    <h3 class="tour-card-title">African Safari</h3>
+                    <div class="tour-card-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Kenya & Tanzania
+                    </div>
+                    <p class="tour-card-description">
+                        10-day luxury safari experience. Witness the Great Migration and 
+                        stay in premium tented camps with expert guides.
+                    </p>
+                    
+                    <div class="tour-card-features">
+                        <div class="tour-feature">
+                            <i class="fas fa-users"></i>
+                            Max 12 People
+                        </div>
+                        <div class="tour-feature">
+                            <i class="fas fa-campground"></i>
+                            Luxury Tented Camps
+                        </div>
+                        <div class="tour-feature">
+                            <i class="fas fa-utensils"></i>
+                            All Meals Included
+                        </div>
+                        <div class="tour-feature">
+                            <i class="fas fa-car"></i>
+                            4x4 Safari Vehicles
+                        </div>
+                    </div>
+                    
+                    <div class="tour-card-highlights">
+                        <h4><i class="fas fa-star"></i> Tour Highlights</h4>
+                        <div class="tour-highlights-list">
+                            <div class="tour-highlight">Great Migration Viewing</div>
+                            <div class="tour-highlight">Serengeti Game Drives</div>
+                            <div class="tour-highlight">Maasai Cultural Experience</div>
+                        </div>
+                    </div>
+                    
+                    <div class="tour-card-footer">
+                        <div class="tour-card-rating">
+                            <div class="tour-rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="tour-rating-text">4.9 (156 reviews)</span>
+                        </div>
+                        <div class="tour-card-actions">
+                            <a href="#booking" class="btn btn-accent btn-sm">
+                                <i class="fas fa-ticket-alt"></i>
+                                Book Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Travelers Say</h2>
+            <div class="testimonial-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-text">
+                        "The European Explorer tour exceeded all my expectations. Every detail was perfectly planned, and our guide was incredibly knowledgeable. I'll definitely travel with Wanderlust again!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Sarah Johnson">
+                        </div>
+                        <div>
+                            <div class="testimonial-name">Sarah Johnson</div>
+                            <div class="testimonial-location">New York, USA</div>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-text">
+                        "The African Safari was a dream come true. From the wildlife sightings to the luxury accommodations, everything was exceptional. Highly recommend this experience!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">
+                            <img src="https://randomuser.me/api/portraits/women/67.jpg" alt="Emily Chen">
+                        </div>
+                        <div>
+                            <div class="testimonial-name">Emily Chen</div>
+                            <div class="testimonial-location">Sydney, Australia</div>
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners">
+        <div class="container">
+            <h2 class="section-title">Our Trusted Partners</h2>
+            <div class="partners-grid">
+                <img src="https://via.placeholder.com/150x80/1E90FF/FFFFFF?text=AIRLINE" alt="Airline Partner" class="partner-logo">
+                <img src="https://via.placeholder.com/150x80/1E90FF/FFFFFF?text=HOTEL" alt="Hotel Partner" class="partner-logo">
+                <img src="https://via.placeholder.com/150x80/1E90FF/FFFFFF?text=TOUR+GUIDE" alt="Tour Guide Partner" class="partner-logo">
+                <img src="https://via.placeholder.com/150x80/1E90FF/FFFFFF?text=INSURANCE" alt="Insurance Partner" class="partner-logo">
+                <img src="https://via.placeholder.com/150x80/1E90FF/FFFFFF?text=CRUISE" alt="Cruise Partner" class="partner-logo">
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="section booking" id="booking">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Book Your Adventure</h2>
+            <div class="booking-form">
+                <form id="bookingForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="full-name" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="full-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control" id="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="tour-package" class="form-label">Tour Package</label>
+                            <select class="form-control" id="tour-package" required>
+                                <option value="">Select a package</option>
+                                <option value="european-explorer">European Explorer - $3,499</option>
+                                <option value="asian-adventure">Asian Adventure - $2,899</option>
+                                <option value="african-safari">African Safari - $4,199</option>
+                                <option value="bali-paradise">Bali Paradise - $1,299</option>
+                                <option value="santorini-retreat">Santorini Retreat - $1,899</option>
+                                <option value="kyoto-cultural">Kyoto Cultural - $2,199</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="departure-date" class="form-label">Departure Date</label>
+                            <input type="date" class="form-control" id="departure-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="travelers" class="form-label">Number of Travelers</label>
+                            <select class="form-control" id="travelers" required>
+                                <option value="1">1 Traveler</option>
+                                <option value="2">2 Travelers</option>
+                                <option value="3">3 Travelers</option>
+                                <option value="4">4 Travelers</option>
+                                <option value="5">5+ Travelers</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="special-requests" class="form-label">Special Requests</label>
+                        <textarea class="form-control" id="special-requests" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-accent" style="width: 100%;">Complete Booking</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Success Section -->
+    <section class="booking-success" id="booking-success">
+        <div class="container">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2 class="success-title">Booking Confirmed!</h2>
+            <p class="success-message">Thank you for choosing Wanderlust Adventures. Your booking has been successfully submitted. We've sent a confirmation email with all the details. Our travel specialist will contact you within 24 hours to finalize your itinerary.</p>
+            
+            <div class="booking-details">
+                <div class="detail-row">
+                    <span class="detail-label">Booking Reference:</span>
+                    <span id="booking-ref">WL-2023-4872</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Tour Package:</span>
+                    <span id="confirmed-package">European Explorer</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Departure Date:</span>
+                    <span id="confirmed-date">October 15, 2023</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Travelers:</span>
+                    <span id="confirmed-travelers">2</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Total Amount:</span>
+                    <span id="confirmed-amount">$6,998.00</span>
+                </div>
+            </div>
+            
+            <div class="hero-buttons">
+                <a href="#" class="btn">Back to Home</a>
+                <a href="#" class="btn btn-secondary">Download Itinerary</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3 class="footer-logo">
+                        <i class="fas fa-globe-americas"></i>
+                        Wanderlust
+                    </h3>
+                    <p>Creating unforgettable travel experiences since 2015. We believe in sustainable tourism and creating meaningful connections between travelers and local cultures.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#tours">Tours</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#booking">Book Now</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Adventure Street, Travel City</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@wanderlust.com</p>
+                    <p><i class="fas fa-clock"></i> Mon-Fri: 9am-6pm</p>
+                </div>
+                <div class="footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for travel inspiration and exclusive deals.</p>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Your email address">
+                        <button type="submit" class="newsletter-btn"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Wanderlust Adventures. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
